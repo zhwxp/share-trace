@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T10:18:38+08:00",
- "latest_trade_date": "2026-12-17",
+ "generated_at": "2026-12-21T06:42:00+08:00",
+ "latest_trade_date": "2026-12-18",
  "first_trade_date": "2012-01-04",
  "params": {
   "floor_yi": 2.0,
@@ -117,9 +117,9 @@
    "kline_code": "sh.000016",
    "kline_source": "index",
    "first_date": "2012-01-04",
-   "last_date": "2026-12-17",
-   "rows": 3632,
-   "flow_days": 3632,
+   "last_date": "2026-12-18",
+   "rows": 3633,
+   "flow_days": 3633,
    "events": 36,
    "etfs_used": [
     "510050"
@@ -130,9 +130,9 @@
    "kline_code": "sh.000300",
    "kline_source": "index",
    "first_date": "2012-05-28",
-   "last_date": "2026-12-17",
-   "rows": 3539,
-   "flow_days": 3539,
+   "last_date": "2026-12-18",
+   "rows": 3540,
+   "flow_days": 3540,
    "events": 77,
    "etfs_used": [
     "510300",
@@ -146,9 +146,9 @@
    "kline_code": "sh.000010",
    "kline_source": "index",
    "first_date": "2012-01-04",
-   "last_date": "2026-12-17",
-   "rows": 3632,
-   "flow_days": 3632,
+   "last_date": "2026-12-18",
+   "rows": 3633,
+   "flow_days": 3633,
    "events": 22,
    "etfs_used": [
     "510180"
@@ -159,9 +159,9 @@
    "kline_code": "sh.000906",
    "kline_source": "index",
    "first_date": "2019-12-16",
-   "last_date": "2026-12-17",
-   "rows": 1699,
-   "flow_days": 1699,
+   "last_date": "2026-12-18",
+   "rows": 1700,
+   "flow_days": 1700,
    "events": 8,
    "etfs_used": [
     "515800"
@@ -172,9 +172,9 @@
    "kline_code": "000510",
    "kline_source": "index",
    "first_date": "2024-10-15",
-   "last_date": "2026-12-17",
-   "rows": 531,
-   "flow_days": 531,
+   "last_date": "2026-12-18",
+   "rows": 532,
+   "flow_days": 532,
    "events": 0,
    "etfs_used": [
     "512050",
@@ -187,9 +187,9 @@
    "kline_code": "sh.000905",
    "kline_source": "index",
    "first_date": "2013-03-15",
-   "last_date": "2026-12-17",
-   "rows": 3344,
-   "flow_days": 3344,
+   "last_date": "2026-12-18",
+   "rows": 3345,
+   "flow_days": 3345,
    "events": 29,
    "etfs_used": [
     "510500",
@@ -202,9 +202,9 @@
    "kline_code": "sh.000852",
    "kline_source": "index",
    "first_date": "2016-11-04",
-   "last_date": "2026-12-17",
-   "rows": 2459,
-   "flow_days": 2459,
+   "last_date": "2026-12-18",
+   "rows": 2460,
+   "flow_days": 2460,
    "events": 85,
    "etfs_used": [
     "512100",
@@ -218,8 +218,8 @@
    "kline_code": "sz.399006",
    "kline_source": "index",
    "first_date": "2016-11-08",
-   "last_date": "2026-12-17",
-   "rows": 2457,
+   "last_date": "2026-12-18",
+   "rows": 2458,
    "flow_days": 2455,
    "events": 15,
    "etfs_used": [
@@ -231,8 +231,8 @@
    "kline_code": "sz.399673",
    "kline_source": "index",
    "first_date": "2016-11-08",
-   "last_date": "2026-12-17",
-   "rows": 2457,
+   "last_date": "2026-12-18",
+   "rows": 2458,
    "flow_days": 2455,
    "events": 12,
    "etfs_used": [
@@ -244,8 +244,8 @@
    "kline_code": "sz.399330",
    "kline_source": "index",
    "first_date": "2016-11-08",
-   "last_date": "2026-12-17",
-   "rows": 2457,
+   "last_date": "2026-12-18",
+   "rows": 2458,
    "flow_days": 2455,
    "events": 0,
    "etfs_used": [
@@ -257,9 +257,9 @@
    "kline_code": "sh.588080",
    "kline_source": "index",
    "first_date": "2020-11-16",
-   "last_date": "2026-12-17",
-   "rows": 1478,
-   "flow_days": 1478,
+   "last_date": "2026-12-18",
+   "rows": 1479,
+   "flow_days": 1479,
    "events": 4,
    "etfs_used": [
     "588000",
@@ -272,9 +272,9 @@
    "kline_code": "sh.588800",
    "kline_source": "index",
    "first_date": "2023-11-16",
-   "last_date": "2026-12-17",
-   "rows": 749,
-   "flow_days": 749,
+   "last_date": "2026-12-18",
+   "rows": 750,
+   "flow_days": 750,
    "events": 5,
    "etfs_used": [
     "588800"
@@ -285,9 +285,9 @@
    "kline_code": "sh.000001",
    "kline_source": "index",
    "first_date": "2012-01-04",
-   "last_date": "2026-12-17",
-   "rows": 3632,
-   "flow_days": 3632,
+   "last_date": "2026-12-18",
+   "rows": 3633,
+   "flow_days": 3633,
    "events": 25,
    "etfs_used": [
     "510210"
@@ -298,8 +298,8 @@
    "kline_code": "000813",
    "kline_source": "index",
    "first_date": "2021-03-03",
-   "last_date": "2026-12-17",
-   "rows": 1407,
+   "last_date": "2026-12-18",
+   "rows": 1408,
    "flow_days": 1406,
    "events": 12,
    "etfs_used": [
@@ -311,9 +311,9 @@
    "kline_code": "000815",
    "kline_source": "index",
    "first_date": "2021-01-13",
-   "last_date": "2026-12-17",
-   "rows": 1437,
-   "flow_days": 1437,
+   "last_date": "2026-12-18",
+   "rows": 1438,
+   "flow_days": 1438,
    "events": 2,
    "etfs_used": [
     "515170"
@@ -324,9 +324,9 @@
    "kline_code": "000819",
    "kline_source": "index",
    "first_date": "2017-09-01",
-   "last_date": "2026-12-17",
-   "rows": 2255,
-   "flow_days": 2255,
+   "last_date": "2026-12-18",
+   "rows": 2256,
+   "flow_days": 2256,
    "events": 10,
    "etfs_used": [
     "512400"
@@ -337,9 +337,9 @@
    "kline_code": "000861",
    "kline_source": "index",
    "first_date": "2019-12-18",
-   "last_date": "2026-12-17",
-   "rows": 1697,
-   "flow_days": 1697,
+   "last_date": "2026-12-18",
+   "rows": 1698,
+   "flow_days": 1698,
    "events": 3,
    "etfs_used": [
     "515900"
@@ -350,9 +350,9 @@
    "kline_code": "000913",
    "kline_source": "index",
    "first_date": "2013-10-28",
-   "last_date": "2026-12-17",
-   "rows": 3198,
-   "flow_days": 3198,
+   "last_date": "2026-12-18",
+   "rows": 3199,
+   "flow_days": 3199,
    "events": 4,
    "etfs_used": [
     "512010"
@@ -363,8 +363,8 @@
    "kline_code": "sz.159995",
    "kline_source": "index",
    "first_date": "2020-02-10",
-   "last_date": "2026-12-17",
-   "rows": 1666,
+   "last_date": "2026-12-18",
+   "rows": 1667,
    "flow_days": 1665,
    "events": 1,
    "etfs_used": [
@@ -376,9 +376,9 @@
    "kline_code": "sz.399808",
    "kline_source": "index",
    "first_date": "2021-02-04",
-   "last_date": "2026-12-17",
-   "rows": 1421,
-   "flow_days": 1421,
+   "last_date": "2026-12-18",
+   "rows": 1422,
+   "flow_days": 1422,
    "events": 5,
    "etfs_used": [
     "516160"
@@ -389,9 +389,9 @@
    "kline_code": "sz.399967",
    "kline_source": "index",
    "first_date": "2016-08-08",
-   "last_date": "2026-12-17",
-   "rows": 2516,
-   "flow_days": 2516,
+   "last_date": "2026-12-18",
+   "rows": 2517,
+   "flow_days": 2517,
    "events": 5,
    "etfs_used": [
     "512660"
@@ -402,9 +402,9 @@
    "kline_code": "399975",
    "kline_source": "index",
    "first_date": "2016-08-08",
-   "last_date": "2026-12-17",
-   "rows": 2516,
-   "flow_days": 2516,
+   "last_date": "2026-12-18",
+   "rows": 2517,
+   "flow_days": 2517,
    "events": 4,
    "etfs_used": [
     "512000",
@@ -416,9 +416,9 @@
    "kline_code": "399986",
    "kline_source": "index",
    "first_date": "2017-08-03",
-   "last_date": "2026-12-17",
-   "rows": 2276,
-   "flow_days": 2276,
+   "last_date": "2026-12-18",
+   "rows": 2277,
+   "flow_days": 2277,
    "events": 6,
    "etfs_used": [
     "512800"
@@ -429,9 +429,9 @@
    "kline_code": "399987",
    "kline_source": "index",
    "first_date": "2019-05-06",
-   "last_date": "2026-12-17",
-   "rows": 1852,
-   "flow_days": 1852,
+   "last_date": "2026-12-18",
+   "rows": 1853,
+   "flow_days": 1853,
    "events": 9,
    "etfs_used": [
     "512690"
@@ -442,9 +442,9 @@
    "kline_code": "399989",
    "kline_source": "index",
    "first_date": "2019-06-17",
-   "last_date": "2026-12-17",
-   "rows": 1823,
-   "flow_days": 1823,
+   "last_date": "2026-12-18",
+   "rows": 1824,
+   "flow_days": 1824,
    "events": 7,
    "etfs_used": [
     "512170"
@@ -455,9 +455,9 @@
    "kline_code": "sh.512760",
    "kline_source": "index",
    "first_date": "2019-06-12",
-   "last_date": "2026-12-17",
-   "rows": 1826,
-   "flow_days": 1826,
+   "last_date": "2026-12-18",
+   "rows": 1827,
+   "flow_days": 1827,
    "events": 7,
    "etfs_used": [
     "512760"
@@ -468,9 +468,9 @@
    "kline_code": "sh.512960",
    "kline_source": "index",
    "first_date": "2019-01-18",
-   "last_date": "2026-12-17",
-   "rows": 1919,
-   "flow_days": 1919,
+   "last_date": "2026-12-18",
+   "rows": 1920,
+   "flow_days": 1920,
    "events": 4,
    "etfs_used": [
     "512960"
@@ -481,9 +481,9 @@
    "kline_code": "sh.562500",
    "kline_source": "index",
    "first_date": "2021-12-29",
-   "last_date": "2026-12-17",
-   "rows": 1204,
-   "flow_days": 1204,
+   "last_date": "2026-12-18",
+   "rows": 1205,
+   "flow_days": 1205,
    "events": 3,
    "etfs_used": [
     "562500"
@@ -494,9 +494,9 @@
    "kline_code": "930632",
    "kline_source": "index",
    "first_date": "2021-09-27",
-   "last_date": "2026-12-17",
-   "rows": 1266,
-   "flow_days": 1266,
+   "last_date": "2026-12-18",
+   "rows": 1267,
+   "flow_days": 1267,
    "events": 5,
    "etfs_used": [
     "562800"
@@ -507,9 +507,9 @@
    "kline_code": "930726",
    "kline_source": "index",
    "first_date": "2019-05-20",
-   "last_date": "2026-12-17",
-   "rows": 1842,
-   "flow_days": 1842,
+   "last_date": "2026-12-18",
+   "rows": 1843,
+   "flow_days": 1843,
    "events": 3,
    "etfs_used": [
     "512290"
@@ -520,9 +520,9 @@
    "kline_code": "931066",
    "kline_source": "index",
    "first_date": "2019-08-26",
-   "last_date": "2026-12-17",
-   "rows": 1773,
-   "flow_days": 1773,
+   "last_date": "2026-12-18",
+   "rows": 1774,
+   "flow_days": 1774,
    "events": 2,
    "etfs_used": [
     "512710"
@@ -533,9 +533,9 @@
    "kline_code": "931079",
    "kline_source": "index",
    "first_date": "2019-10-16",
-   "last_date": "2026-12-17",
-   "rows": 1742,
-   "flow_days": 1742,
+   "last_date": "2026-12-18",
+   "rows": 1743,
+   "flow_days": 1743,
    "events": 7,
    "etfs_used": [
     "515050"
@@ -546,9 +546,9 @@
    "kline_code": "931151",
    "kline_source": "index",
    "first_date": "2020-12-18",
-   "last_date": "2026-12-17",
-   "rows": 1454,
-   "flow_days": 1454,
+   "last_date": "2026-12-18",
+   "rows": 1455,
+   "flow_days": 1455,
    "events": 2,
    "etfs_used": [
     "515790"
@@ -559,8 +559,8 @@
    "kline_code": "931152",
    "kline_source": "index",
    "first_date": "2020-04-10",
-   "last_date": "2026-12-17",
-   "rows": 1623,
+   "last_date": "2026-12-18",
+   "rows": 1624,
    "flow_days": 1622,
    "events": 2,
    "etfs_used": [
@@ -572,9 +572,9 @@
    "kline_code": "931160",
    "kline_source": "index",
    "first_date": "2019-09-06",
-   "last_date": "2026-12-17",
-   "rows": 1764,
-   "flow_days": 1764,
+   "last_date": "2026-12-18",
+   "rows": 1765,
+   "flow_days": 1765,
    "events": 19,
    "etfs_used": [
     "515880"
@@ -585,9 +585,9 @@
    "kline_code": "931238",
    "kline_source": "index",
    "first_date": "2023-11-01",
-   "last_date": "2026-12-17",
-   "rows": 793,
-   "flow_days": 760,
+   "last_date": "2026-12-18",
+   "rows": 794,
+   "flow_days": 761,
    "events": 2,
    "etfs_used": [
     "517520"
@@ -598,9 +598,9 @@
    "kline_code": "H30184",
    "kline_source": "index",
    "first_date": "2019-06-12",
-   "last_date": "2026-12-17",
-   "rows": 1826,
-   "flow_days": 1826,
+   "last_date": "2026-12-18",
+   "rows": 1827,
+   "flow_days": 1827,
    "events": 11,
    "etfs_used": [
     "512480"
@@ -611,9 +611,9 @@
    "kline_code": "sh.510900",
    "kline_source": "index",
    "first_date": "2012-10-22",
-   "last_date": "2026-12-17",
-   "rows": 3440,
-   "flow_days": 3440,
+   "last_date": "2026-12-18",
+   "rows": 3441,
+   "flow_days": 3441,
    "events": 10,
    "etfs_used": [
     "510900"
@@ -624,9 +624,9 @@
    "kline_code": "sh.513180",
    "kline_source": "index",
    "first_date": "2021-05-25",
-   "last_date": "2026-12-17",
-   "rows": 1352,
-   "flow_days": 1352,
+   "last_date": "2026-12-18",
+   "rows": 1353,
+   "flow_days": 1353,
    "events": 1,
    "etfs_used": [
     "513180",
@@ -638,9 +638,9 @@
    "kline_code": "931787",
    "kline_source": "index",
    "first_date": "2022-07-12",
-   "last_date": "2026-12-17",
-   "rows": 1093,
-   "flow_days": 1046,
+   "last_date": "2026-12-18",
+   "rows": 1094,
+   "flow_days": 1047,
    "events": 4,
    "etfs_used": [
     "513120"
@@ -651,9 +651,9 @@
    "kline_code": "sh.513050",
    "kline_source": "etf",
    "first_date": "2017-01-18",
-   "last_date": "2026-12-17",
-   "rows": 2407,
-   "flow_days": 2407,
+   "last_date": "2026-12-18",
+   "rows": 2408,
+   "flow_days": 2408,
    "events": 1,
    "etfs_used": [
     "513050"
@@ -664,9 +664,9 @@
    "kline_code": "sh.518850",
    "kline_source": "index",
    "first_date": "2020-06-05",
-   "last_date": "2026-12-17",
-   "rows": 1586,
-   "flow_days": 1586,
+   "last_date": "2026-12-18",
+   "rows": 1587,
+   "flow_days": 1587,
    "events": 1,
    "etfs_used": [
     "518850"
@@ -677,9 +677,9 @@
    "kline_code": "sh.518880",
    "kline_source": "index",
    "first_date": "2013-07-29",
-   "last_date": "2026-12-17",
-   "rows": 3256,
-   "flow_days": 3256,
+   "last_date": "2026-12-18",
+   "rows": 3257,
+   "flow_days": 3257,
    "events": 10,
    "etfs_used": [
     "518880"
@@ -695,6 +695,37 @@
  },
  "unresolved": {
   "note": "有行情但源头没份额/接口失败而没补齐的日期，下次运行会再试",
-  "by_series": {}
+  "by_series": {
+   "etf/159919": [
+    "2026-12-18"
+   ],
+   "etf/159922": [
+    "2026-12-18"
+   ],
+   "etf/159845": [
+    "2026-12-18"
+   ],
+   "etf/159629": [
+    "2026-12-18"
+   ],
+   "etf/159915": [
+    "2026-12-18"
+   ],
+   "etf/159949": [
+    "2026-12-18"
+   ],
+   "etf/159901": [
+    "2026-12-18"
+   ],
+   "etf/159995": [
+    "2026-12-18"
+   ],
+   "etf/159992": [
+    "2026-12-18"
+   ],
+   "etf/159870": [
+    "2026-12-18"
+   ]
+  }
  }
 }
